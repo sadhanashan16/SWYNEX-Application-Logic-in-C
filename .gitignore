@@ -1,0 +1,13 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# Temporary and runtime data files
+tasks_data.txt
+*.tmp
+*.bak
+*.log
